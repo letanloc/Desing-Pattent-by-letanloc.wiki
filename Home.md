@@ -23,8 +23,7 @@ class  Programer{
 	}
 }
  ```
-``` JAVA 
-
+```JAVA 
 gia tri a 1000
 gia tri b 1233
 ```
