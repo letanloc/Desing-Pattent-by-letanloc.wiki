@@ -30,3 +30,21 @@ gia tri b 1233
 <p> Đa kế thừa không được sử dụng trong Java để giảm tính phức tạp.
  </p>
 <p>vi du </p>
+```JAVA 
+
+class A{  
+void msg(){System.out.println("Hello");}  
+}  
+class B{  
+void msg(){System.out.println("Welcome");}  
+}  
+class C extends A,B
+{ //gia su neu no da co  
+   
+ Public Static void main(String args[]){  
+   C obj=new C();  
+   obj.msg();//Bay gio phuong thuc msg() nao se duoc goi?  
+}  
+}  
+
+```
