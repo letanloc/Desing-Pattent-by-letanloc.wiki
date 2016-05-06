@@ -52,5 +52,7 @@ class C extends A,B
   khi đa kế thừa nhiều lớp khác nhau vd ở trên la kê thừa a và b và a,b có hai hàm trùng nhau  thì main chạy sẽ            không hiểu là thằng nào, java đã hạn chế vấn đề đấy.
 </p>
 ### implements  
-<p> dùng đễ kế thừa các lớp interface </p>
+<p> dùng đễ kế thừa các lớp interface  : interface là một class chị chứa các  method(hàm) abstract và các  biến final   khi một class implement một interface thi  thì nó phải  thêm vào các method từ inteface và thực hiện thêm override các hàm đó.
+ 
+</p>
 
