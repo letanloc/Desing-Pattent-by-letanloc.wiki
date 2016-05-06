@@ -52,7 +52,31 @@ class C extends A,B
   khi đa kế thừa nhiều lớp khác nhau vd ở trên la kê thừa a và b và a,b có hai hàm trùng nhau  thì main chạy sẽ            không hiểu là thằng nào, java đã hạn chế vấn đề đấy.
 </p>
 ### implements  
-<p> dùng đễ kế thừa các lớp interface  : interface là một class chị chứa các  method(hàm) abstract và các  biến final   khi một class implement một interface thi  thì nó phải  thêm vào các method từ inteface và thực hiện thêm override các hàm đó.
- 
+<p> dùng đễ kế thừa các lớp interface  : interface là một class chị chứa các  method(hàm) abstract và các  biến final   khi một class implement một interface thi  thì nó phải  thêm vào các method từ inteface và thực hiện thêm override các hàm đó, một interface có thể đươc kế thừa từ nhiều lớp khác nhau, một class có thể có nhiều interface khác nhau.
+ </p>
+<p>
+ Khi sử dụng các hàm  có giá trị sử dụng chung cho nhiều class khác nhau theo tôi thì nên  thực hiện tạo các hàm sự dụng chung cho nó 
 </p>
+```JAVA 
+package designPatten;
 
+import Model.PhepTinh;
+
+public class Tinhtoan  implements PhepTinh{
+
+	
+	@Override
+	public void Cong(int a, int b) {
+		// TODO Auto-generated method stub
+		
+		System.out.println((a+b)+"");
+	}
+
+	@Override
+	public void Tru(int a, int b) {
+		// TODO Auto-generated method stub
+		System.out.println((a-b)+"");
+	} 
+
+}
+```
