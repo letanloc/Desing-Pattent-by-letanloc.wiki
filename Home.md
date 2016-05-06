@@ -18,7 +18,17 @@ class  Programer{
  class main{
 	public static void main(String[] args) {
 		Programer  proramnet = new Programer();
-	   System.out.print("gia tri a "+ );
+	       System.out.print("gia tri a "+ proramnet.Salary);
+               System.out.print("gia tri b " +proramnet.pro) );
 	}
 }
+```
+<p>
+ Kết quả in ra sẽ là:
+</p>
+```JAVA 
+gia tri a 1000
+gia tri b 1233
+
+
 ```
