@@ -27,3 +27,6 @@ class  Programer{
 gia tri a 1000
 gia tri b 1233
 ```
+<p> Đa kế thừa không được sử dụng trong Java để giảm tính phức tạp.
+ </p>
+<p>vi du </p>
