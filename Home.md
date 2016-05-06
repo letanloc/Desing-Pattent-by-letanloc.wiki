@@ -58,6 +58,19 @@ class C extends A,B
  Khi sử dụng các hàm  có giá trị sử dụng chung cho nhiều class khác nhau theo tôi thì nên  thực hiện tạo các hàm sự dụng chung cho nó 
 </p>
 ```JAVA 
+
+package Model;
+
+public interface PhepTinh {
+
+		void  Cong(int a , int b);
+		void  Tru (int a, int b);
+		 
+}
+
+
+
+
 package designPatten;
 
 import Model.PhepTinh;
