@@ -30,7 +30,8 @@ gia tri b 1233
 <p> Đa kế thừa không được sử dụng trong Java để giảm tính phức tạp.
  </p>
 <p>vi du </p>
-```JAVA 
+
+```JAVA
 
 class A{  
 void msg(){System.out.println("Hello");}  
@@ -46,5 +47,4 @@ class C extends A,B
    obj.msg();//Bay gio phuong thuc msg() nao se duoc goi?  
 }  
 }  
-
 ```
