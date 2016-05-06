@@ -48,3 +48,6 @@ class C extends A,B
 }  
 }  
 ```
+<p> 
+  khi đa kế thừa nhiều lớp khác nhau vd ở trên la kê thừa a và b và a,b có hai hàm trùng nhau  thì main chạy sẽ            không hiểu là thằng nào, java đã hạn chế vấn đề đấy.
+</p>
