@@ -22,13 +22,8 @@ class  Programer{
                System.out.print("gia tri b " +proramnet.pro) );
 	}
 }
-```
-<p>
- Kết quả in ra sẽ là:
-</p>
 ```JAVA 
 gia tri a 1000
 gia tri b 1233
-
-
+```
 ```
