@@ -22,8 +22,8 @@ class  Programer{
                System.out.print("gia tri b " +proramnet.pro) );
 	}
 }
-```JAVA 
+ 
 gia tri a 1000
 gia tri b 1233
-```
+
 ```
