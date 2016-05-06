@@ -93,3 +93,9 @@ public class Tinhtoan  implements PhepTinh{
 
 }
 ```
+## instanceof
+<p>
+instanceof đùng để kiểm tra kiểu dữ liệu   của nó 
+ví dụ a exstent  b 
+khi a instanceof b  thì nó sẽ xem thử a có phải là b hay không.
+</p>
