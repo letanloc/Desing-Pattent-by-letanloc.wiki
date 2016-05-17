@@ -180,4 +180,25 @@ System.out.println("CTG lai suat la: "+b3.getRateOfInterest());
 
 
 ```
+<p> chúng ta có thể thực hiện một hành động đơn theo nhiều cách khác nhau gọi là tính đa hình. bắng cách nạp chồng và ghi đè </p>
+<p> đa hinhd trong java không thể có bởi 1 thuộc tính dữ liệu </p>
+<p> ví dụ</p>
+```JAVA 
+package defaultA;
+class a{
+	 int thuoctinh =10;
+}
+ class  b extends a{
+	 int thuoctinh = 20;
+ }
+
+public class demo{  
+public static void main(String args[]){  
+	a  ss =new b();
+	// nó sễ in ra a
+	System.out.println(ss.thuoctinh);
+}
+}  
+```
+
 
