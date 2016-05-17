@@ -99,3 +99,14 @@ instanceof đùng để kiểm tra kiểu dữ liệu   của nó
 ví dụ a exstent  b 
 khi a instanceof b  thì nó sẽ xem thử a có phải là b hay không.
 </p>
+#Tính đa hình trong java 
+<p> Có hai kiểu đa hình trong Java: Đa hình tại compile time và đa hình runtime.</p>
+### Upcasting trong java
+```JAVA  
+ class a{} 
+class b extents a{}
+a =new b();// cái này được gọi là một upcasting 
+```
+<p>
+ theo tôi hiểu upcasting tức là một class b kết thùa class a và khi gọi class a ra có thể   từ class b vì b dã kế thừa a nên chứa tâts cả các giá trị của a
+</p>
