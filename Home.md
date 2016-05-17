@@ -141,3 +141,5 @@ class b extends a{
 // jvm  nó là tạo ra môi trường máy ảo để thực thi mã java bytecode.
 ///Khi việc gọi phương thức được quyết định bởi JVM chứ không phải Compiler, vì thế đó là đa hình tại runtime.
 ```
+### ví du về tính đa hình thât trong Java
+
