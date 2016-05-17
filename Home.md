@@ -110,3 +110,34 @@ a =new b();// cái này được gọi là một upcasting
 <p>
  theo tôi hiểu upcasting tức là một class b kết thùa class a và khi gọi class a ra có thể   từ class b vì b dã kế thừa a nên chứa tâts cả các giá trị của a
 </p>
+#### tham chiếu.
+<p>  tức là một class a dã có phương thức đó  class b kế thưa class a nhưng vẩn có phương thức đó của riêng lớp b cái đó gọi là  ghi đè 
+ </p>
+### vis dụ về môt upcasting ghi đè.
+```JAVA 
+
+package defaultA;
+public class demo {
+	public static void main(String[] args) {		 
+			a  as =new b(); // đây là một upcasting 
+		 	as.run();
+	}
+}
+
+class  a {
+	
+void run(){
+	System.out.print("day là class a ");
+}	
+}
+class b extends a{
+	void run(){
+		System.out.print("day la class b");
+	}
+		
+}
+ // gía trị trả về sẽ là run class b đây là tính da hình runtime 
+// nó khồn được quết định bởi trinh biên dich
+// jvm  nó là tạo ra môi trường máy ảo để thực thi mã java bytecode.
+///Khi việc gọi phương thức được quyết định bởi JVM chứ không phải Compiler, vì thế đó là đa hình tại runtime.
+```
